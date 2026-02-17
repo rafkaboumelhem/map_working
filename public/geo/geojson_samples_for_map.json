@@ -1,0 +1,49 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [35.48305055, 33.896571043, 0],
+          [35.477948379, 33.891505844, 0],
+          [35.480943131, 33.886181839, 0],
+          [35.483716051, 33.882558558, 0],
+          [35.488004832, 33.881893057, 0],
+          [35.493328837, 33.879452888, 0],
+          [35.502497957, 33.878343721, 0],
+          [35.499798982, 33.88259553, 0],
+          [35.502830707, 33.884222309, 0],
+          [35.496397534, 33.885442394, 0],
+          [35.504161708, 33.886921284, 0],
+          [35.503718041, 33.888067424, 0],
+          [35.504013819, 33.8920974, 0],
+          [35.49861587, 33.890581537, 0],
+          [35.493624615, 33.891320982, 0],
+          [35.499207426, 33.894611513, 0],
+          [35.498504953, 33.897384432, 0],
+          [35.492996087, 33.896164348, 0],
+          [35.489816473, 33.896829849, 0]
+        ]
+      },
+      "properties": {
+        "kind": "route",
+        "name": "ako",
+        "description": "real real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [35.5052, 33.8938, 25]
+      },
+      "properties": {
+        "kind": "poi",
+        "name": "Beirut Central Point",
+        "description": "The symbolic center of Beirut's downtown reconstruction, representing the city's resilience after the civil war. Located near Martyrs' Square with its iconic statue."
+      }
+    }
+  ]
+}
